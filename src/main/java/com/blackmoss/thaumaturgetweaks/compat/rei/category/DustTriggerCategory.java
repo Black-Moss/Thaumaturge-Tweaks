@@ -48,8 +48,13 @@ public final class DustTriggerCategory implements DisplayCategory<DustTriggerDis
     private static final int BARRIER_X = 87;
     private static final int BARRIER_Y = 20;
     private static final int OP_COLOR = 0xFF000000 | darkGrayColor();
-    private final ReiDrawable resultIcon =
-            new ReiDrawable(TEXTURE, 41, 7, 30, 30, 512, 512, 0, 0, 0, 0, 112, 12);
+    private final ReiDrawable resultIcon = new ReiDrawable(TEXTURE,
+            41, 7,
+            30, 30,
+            512, 512,
+            0, 0,
+            0, 0,
+            112, 12);
     private final Renderer icon;
 
     public DustTriggerCategory() {
@@ -143,9 +148,11 @@ public final class DustTriggerCategory implements DisplayCategory<DustTriggerDis
         }
 
         widgets.add(Widgets.createDrawableWidget(
-                new ReiTextDrawable(Component.literal("+"), 2.0F, OP_COLOR, start.x + 34, start.y + 20)));
+                new ReiTextDrawable(Component.literal("+"), 2.0F, OP_COLOR,
+                        start.x + 34, start.y + 20)));
         widgets.add(Widgets.createDrawableWidget(
-                new ReiTextDrawable(Component.literal("="), 2.0F, OP_COLOR, start.x + 90, start.y + 20)));
+                new ReiTextDrawable(Component.literal("="), 2.0F, OP_COLOR,
+                        start.x + 90, start.y + 20)));
 
         if (!recipe.doesPassGate(Minecraft.getInstance().player)) {
             Slot barrier = Widgets.createSlot(new Point(start.x + BARRIER_X, start.y + BARRIER_Y))

@@ -14,10 +14,7 @@ import org.jetbrains.annotations.Nullable;
 public final class AspectEntryHelper {
     public static final String ENTRY_UID = "thaumaturgetweaks:aspect";
 
-    private static final ResourceLocation UNKNOWN = ThaumaturgeTweaks.identifier("unknown");
-
-    private AspectEntryHelper() {
-    }
+    private static final ResourceLocation UNKNOWN = ThaumaturgeTweaks.id("unknown");
 
     @Nullable
     public static ResourceKey<IAspect> keyOf(@Nullable Holder<IAspect> aspect) {
@@ -50,6 +47,7 @@ public final class AspectEntryHelper {
         return AspectComponents.name(holder);
     }
 
+    @SuppressWarnings("unused")
     public static int compare(@Nullable AspectInstance a, @Nullable AspectInstance b) {
         if (a == b) {
             return 0;

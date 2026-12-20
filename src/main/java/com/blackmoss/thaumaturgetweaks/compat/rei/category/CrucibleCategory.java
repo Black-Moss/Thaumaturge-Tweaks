@@ -42,8 +42,19 @@ public final class CrucibleCategory implements DisplayCategory<CrucibleDisplay> 
     private static final int ASPECT_X = 66;
     private static final int ASPECT_Y = 66;
     private static final int ASPECT_SPACING = 22;
-    private final ReiDrawable background = new ReiDrawable(TEXTURE, 2, 5, 109, 129, 512, 512, 0, 0, 9, 10);
-    private final ReiDrawable arrow = new ReiDrawable(TEXTURE, 199, 168, 26, 26, 512, 512, 0, 0, 0, 0, 16, 6);
+    private final ReiDrawable background = new ReiDrawable(TEXTURE,
+            2, 5,
+            109, 129,
+            512, 512,
+            0, 0,
+            9, 10);
+    private final ReiDrawable arrow = new ReiDrawable(TEXTURE,
+            199, 168,
+            26, 26,
+            512, 512,
+            0, 0,
+            0, 0,
+            16, 6);
     private final Renderer icon;
 
     public CrucibleCategory() {

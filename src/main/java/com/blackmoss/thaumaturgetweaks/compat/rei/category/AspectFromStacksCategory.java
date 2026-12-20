@@ -43,8 +43,19 @@ public final class AspectFromStacksCategory implements DisplayCategory<AspectFro
     private static final int STACK_SLOT_ORIGIN_X = 6;
     private static final int STACK_SLOT_ORIGIN_Y = 32;
     private static final int STACK_SLOT_SPACING = 18;
-    private final ReiDrawable resultSlot = new ReiDrawable(TEXTURE, 40, 6, 32, 32, 512, 512, 0, 77, 72, 72);
-    private final ReiDrawable innerBackground = new ReiDrawable(INNER_TEXTURE, 0, 0, 163, 74, 256, 256, 0, 0, 0, 0, 5, 30);
+    private final ReiDrawable resultSlot = new ReiDrawable(TEXTURE,
+            40, 6,
+            32, 32,
+            512, 512,
+            0, 77,
+            72, 72);
+    private final ReiDrawable innerBackground = new ReiDrawable(INNER_TEXTURE,
+            0, 0,
+            163, 74,
+            256, 256,
+            0, 0,
+            0, 0,
+            5, 30);
     private final Renderer icon;
 
     public AspectFromStacksCategory() {

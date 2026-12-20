@@ -21,8 +21,7 @@ public final class AspectEntryRenderer implements EntryRenderer<AspectInstance> 
             @NotNull EntryStack<AspectInstance> entry,
             @NotNull GuiGraphics graphics,
             @NotNull Rectangle bounds,
-            int mouseX,
-            int mouseY,
+            int mouseX, int mouseY,
             float delta) {
         AspectInstance value = entry.getValue();
         if (value == null || value.aspect() == null) {

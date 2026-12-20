@@ -1,4 +1,4 @@
-package com.blackmoss.thaumaturgetweaks.mixin.client.item;
+package com.blackmoss.thaumaturgetweaks.mixin.client;
 
 import com.blackmoss.thaumaturgetweaks.containerscan.ContainerScanHelper;
 import com.blackmoss.thaumaturgetweaks.containerscan.ContainerScanRules;
@@ -27,7 +27,7 @@ public abstract class ThaumometerClientHandlerMixin {
     private static boolean thaumaturgetweaks$requestSent;
 
     @Inject(method = "tickScanning", at = @At("HEAD"))
-    private static void thaumaturgetweaks$requestContainerScan(Minecraft mc, LocalPlayer player, CallbackInfo ci) {
+    private static void thaumaturgetweaks$requestContainerScan(Minecraft minecraft, LocalPlayer player, CallbackInfo ci) {
         if (player == null) {
             return;
         }

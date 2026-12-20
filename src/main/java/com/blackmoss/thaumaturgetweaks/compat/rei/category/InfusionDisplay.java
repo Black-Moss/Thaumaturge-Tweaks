@@ -18,19 +18,10 @@ import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
 
-public final class InfusionDisplay<R extends Recipe<?> & IInfusionRecipe> implements Display {
-    private final RecipeHolder<R> holder;
-    private final CategoryIdentifier<?> categoryId;
-
-    InfusionDisplay(RecipeHolder<R> holder, CategoryIdentifier<?> categoryId) {
-        this.holder = Objects.requireNonNull(holder, "holder");
-        this.categoryId = Objects.requireNonNull(categoryId, "categoryId");
-    }
-
-    RecipeHolder<R> holder() {
-        return holder;
-    }
-
+public record InfusionDisplay<R extends Recipe<?> & IInfusionRecipe>(
+        RecipeHolder<R> holder,
+        CategoryIdentifier<?> categoryId
+) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         List<EntryIngredient> list = new ArrayList<>();

@@ -20,19 +20,10 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public final class ArcaneWorkbenchDisplay implements Display {
-    private final RecipeHolder<ArcaneCraftingRecipe> holder;
-
-    ArcaneWorkbenchDisplay(RecipeHolder<ArcaneCraftingRecipe> holder) {
-        this.holder = holder;
-    }
+public record ArcaneWorkbenchDisplay(RecipeHolder<ArcaneCraftingRecipe> holder) implements Display {
 
     private static EntryIngredient itemEntry(Ingredient ingredient) {
         return ReiRecipeEntries.ingredientEntry(ingredient);
-    }
-
-    RecipeHolder<ArcaneCraftingRecipe> holder() {
-        return holder;
     }
 
     @Override

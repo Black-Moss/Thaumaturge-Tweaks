@@ -61,8 +61,19 @@ public final class InfusionCategory<R extends Recipe<?> & IInfusionRecipe> imple
             ChatFormatting.GOLD,
             ChatFormatting.DARK_RED
     };
-    private final ReiDrawable background = new ReiDrawable(TEXTURE, 413, 154, 86, 86, 512, 512, 40, 44, 30, 30);
-    private final ReiDrawable headIcon = new ReiDrawable(TEXTURE, 40, 6, 32, 32, 512, 512, 0, 0, 0, 0, 57, 0);
+    private final ReiDrawable background = new ReiDrawable(TEXTURE,
+            413, 154,
+            86, 86,
+            512, 512,
+            40, 44,
+            30, 30);
+    private final ReiDrawable headIcon = new ReiDrawable(TEXTURE,
+            40, 6,
+            32, 32,
+            512, 512,
+            0, 0,
+            0, 0,
+            57, 0);
     private final Renderer icon;
     private final CategoryIdentifier<InfusionDisplay<R>> id;
     private final Component title;

@@ -21,9 +21,6 @@ public final class AspectSlotAnnotations {
     private static final int ASPECT_TEXTURE_SIZE = 32;
     private static final int ICON_SIZE = 16;
 
-    private AspectSlotAnnotations() {
-    }
-
     public static boolean isAspectVessel(ItemStack stack) {
         if (stack == null || stack.isEmpty()) {
             return false;

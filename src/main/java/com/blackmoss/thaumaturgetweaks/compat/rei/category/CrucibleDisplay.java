@@ -15,17 +15,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public final class CrucibleDisplay implements Display {
-    private final RecipeHolder<CrucibleRecipe> holder;
-
-    CrucibleDisplay(RecipeHolder<CrucibleRecipe> holder) {
-        this.holder = holder;
-    }
-
-    RecipeHolder<CrucibleRecipe> holder() {
-        return holder;
-    }
-
+public record CrucibleDisplay(RecipeHolder<CrucibleRecipe> holder) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         List<EntryIngredient> list = new ArrayList<>();

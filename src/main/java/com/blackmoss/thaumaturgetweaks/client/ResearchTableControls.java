@@ -1,7 +1,7 @@
 package com.blackmoss.thaumaturgetweaks.client;
 
 import com.blackmoss.thaumaturgetweaks.ThaumaturgeTweaks;
-import com.blackmoss.thaumaturgetweaks.mixin.client.screen.research.ResearchTableScreenAccessor;
+import com.blackmoss.thaumaturgetweaks.mixin.client.ResearchTableScreenAccessor;
 import com.leclowndu93150.thaumaturge.client.screen.research.ResearchTableScreen;
 import com.leclowndu93150.thaumaturge.registry.TTSounds;
 import net.minecraft.client.Minecraft;
@@ -24,9 +24,6 @@ public final class ResearchTableControls {
     private static final int SHEET_Y = 8;
     private static final int SHEET_SIZE = 150;
     private static final int HELPER_ROWS = 7;
-
-    private ResearchTableControls() {
-    }
 
     @SubscribeEvent
     public static void onMouseScrolled(ScreenEvent.MouseScrolled.Pre event) {
@@ -162,7 +159,10 @@ public final class ResearchTableControls {
     }
 
     private static boolean inRect(int mx, int my, int x, int y, int w, int h) {
-        return mx >= x && mx < x + w && my >= y && my < y + h;
+        return mx >= x
+                && mx < x + w
+                && my >= y
+                && my < y + h;
     }
 
     private static void playKeySound() {

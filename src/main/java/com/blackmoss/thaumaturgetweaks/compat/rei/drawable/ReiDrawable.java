@@ -29,7 +29,13 @@ public final class ReiDrawable {
             int height,
             int textureWidth,
             int textureHeight) {
-        this(texture, u, v, width, height, textureWidth, textureHeight, 0, 0, 0, 0, 0, 0);
+        this(texture,
+                u, v,
+                width, height,
+                textureWidth, textureHeight,
+                0, 0,
+                0, 0,
+                0, 0);
     }
 
     public ReiDrawable(
@@ -44,23 +50,23 @@ public final class ReiDrawable {
             int paddingBottom,
             int paddingLeft,
             int paddingRight) {
-        this(texture, u, v, width, height, textureWidth, textureHeight, paddingTop, paddingBottom, paddingLeft, paddingRight, 0, 0);
+        this(texture,
+                u, v,
+                width, height,
+                textureWidth, textureHeight,
+                paddingTop, paddingBottom,
+                paddingLeft, paddingRight,
+                0, 0);
     }
 
     public ReiDrawable(
             ResourceLocation texture,
-            int u,
-            int v,
-            int width,
-            int height,
-            int textureWidth,
-            int textureHeight,
-            int paddingTop,
-            int paddingBottom,
-            int paddingLeft,
-            int paddingRight,
-            int offsetX,
-            int offsetY) {
+            int u, int v,
+            int width, int height,
+            int textureWidth, int textureHeight,
+            int paddingTop, int paddingBottom,
+            int paddingLeft, int paddingRight,
+            int offsetX, int offsetY) {
         this.texture = texture;
         this.u = u;
         this.v = v;
@@ -92,8 +98,8 @@ public final class ReiDrawable {
         int drawX = baseX + paddingLeft + offsetX;
         int drawY = baseY + paddingTop + offsetY;
 
-        return Widgets.createDrawableWidget((graphics, mouseX, mouseY, delta) -> GuiBlend.withAlphaBlend(
-                graphics,
+        return Widgets.createDrawableWidget((graphics, mouseX, mouseY, delta)
+                -> GuiBlend.withAlphaBlend(graphics,
                 () -> graphics.blit(
                         texture, drawX, drawY, (float) u, (float) v, width, height, textureWidth, textureHeight)));
     }

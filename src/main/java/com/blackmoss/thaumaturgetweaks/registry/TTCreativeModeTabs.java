@@ -65,7 +65,7 @@ public final class TTCreativeModeTabs {
                 () -> CreativeModeTab.builder()
                         .title(Component.translatable("itemGroup.thaumaturgetweaks.wands"))
                         .icon(TTCreativeModeTabs::wandIcon)
-                        .withTabsBefore(ThaumaturgeTweaks.identifier("aspect_items"))
+                        .withTabsBefore(ThaumaturgeTweaks.id("aspect_items"))
                         .displayItems((parameters, output) -> {
                             List<ItemStack> wands = new ArrayList<>();
                             for (WandRod rod : TTWandParts.rods()) {

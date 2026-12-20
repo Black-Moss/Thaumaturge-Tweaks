@@ -1,7 +1,7 @@
 package com.blackmoss.thaumaturgetweaks.client;
 
 import com.blackmoss.thaumaturgetweaks.ThaumaturgeTweaks;
-import com.blackmoss.thaumaturgetweaks.mixin.client.screen.essentia.ThaumatoriumScreenAccessor;
+import com.blackmoss.thaumaturgetweaks.mixin.client.ThaumatoriumScreenAccessor;
 import com.leclowndu93150.thaumaturge.client.screen.ThaumatoriumScreen;
 import com.leclowndu93150.thaumaturge.content.essentia.thaumatorium.MenuThaumatorium;
 import com.leclowndu93150.thaumaturge.registry.TTSounds;
@@ -20,9 +20,6 @@ public final class ThaumatoriumControls {
     private static final int GRID_W = 32;
     private static final int GRID_H = 48;
     private static final int VISIBLE = 6;
-
-    private ThaumatoriumControls() {
-    }
 
     @SubscribeEvent
     public static void onMouseScrolled(ScreenEvent.MouseScrolled.Pre event) {

@@ -7,12 +7,12 @@
     "ThaumometerItemMixin"
   ],
   "client": [
-    "CreativeModeTabMixin",
-    "client.item.ThaumometerClientHandlerMixin",
-    "client.screen.ContainerScreenAspectIconMixin",
-    "client.screen.essentia.ThaumatoriumScreenAccessor",
-    "client.screen.research.ResearchTableScreenAccessor",
-    "client.screen.research.ResearchTableScreenMixin"
+    "client.ContainerScreenAspectIconMixin",
+    "client.CreativeModeTabMixin",
+    "client.ResearchTableScreenAccessor",
+    "client.ResearchTableScreenMixin",
+    "client.ThaumatoriumScreenAccessor",
+    "client.ThaumometerClientHandlerMixin"
   ],
   "injectors": {
     "defaultRequire": 1

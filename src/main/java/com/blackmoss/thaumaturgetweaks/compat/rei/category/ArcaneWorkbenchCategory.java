@@ -56,9 +56,26 @@ public final class ArcaneWorkbenchCategory implements DisplayCategory<ArcaneWork
     private static final int BARRIER_Y = 8;
     private static final int VIS_CENTER_X = 50;
     private static final int VIS_Y = 12;
-    private final ReiDrawable background = new ReiDrawable(TEXTURE, 225, 31, 102, 102, 512, 512, 36, 0, 30, 30);
-    private final ReiDrawable plate = new ReiDrawable(TEXTURE, 40, 6, 32, 32, 512, 512, 0, 0, 0, 0, PLATE_X, PLATE_Y);
-    private final ReiDrawable arrow = new ReiDrawable(TEXTURE, 135, 152, 23, 23, 512, 512, 0, 0, 0, 0, ARROW_X, ARROW_Y);
+    private final ReiDrawable background = new ReiDrawable(TEXTURE,
+            225, 31,
+            102, 102,
+            512, 512,
+            36, 0,
+            30, 30);
+    private final ReiDrawable plate = new ReiDrawable(TEXTURE,
+            40, 6,
+            32, 32,
+            512, 512,
+            0, 0,
+            0, 0,
+            PLATE_X, PLATE_Y);
+    private final ReiDrawable arrow = new ReiDrawable(TEXTURE,
+            135, 152,
+            23, 23,
+            512, 512,
+            0, 0,
+            0, 0,
+            ARROW_X, ARROW_Y);
     private final Renderer icon;
 
     public ArcaneWorkbenchCategory() {
@@ -72,7 +89,11 @@ public final class ArcaneWorkbenchCategory implements DisplayCategory<ArcaneWork
         return ((ArcaneShapelessCraftingRecipe) recipe).result();
     }
 
-    private static void addGridSlot(List<Widget> widgets, Point start, int x, int y, Ingredient ingredient) {
+    private static void addGridSlot(
+            List<Widget> widgets,
+            Point start,
+            int x, int y,
+            Ingredient ingredient) {
         widgets.add(Widgets.createSlot(new Point(
                         start.x + GRID_ORIGIN_X + x * GRID_SPACING,
                         start.y + GRID_ORIGIN_Y + y * GRID_SPACING))

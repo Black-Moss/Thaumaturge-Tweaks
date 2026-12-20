@@ -1,6 +1,7 @@
-package com.blackmoss.thaumaturgetweaks.compat.rei.category;
+package com.blackmoss.thaumaturgetweaks.compat.rei;
 
 import com.blackmoss.thaumaturgetweaks.client.AspectSlotAnnotations;
+import com.blackmoss.thaumaturgetweaks.compat.rei.category.*;
 import com.blackmoss.thaumaturgetweaks.compat.rei.ingredient.AspectEntryDefinition;
 import com.blackmoss.thaumaturgetweaks.compat.rei.ingredient.AspectVesselItemEntryRenderer;
 import com.blackmoss.thaumaturgetweaks.compat.rei.utils.ResearchUtils;
@@ -42,7 +43,7 @@ import java.util.List;
 import java.util.function.Consumer;
 
 @REIPluginClient
-public final class ReiThaumaturgePlugin implements REIClientPlugin {
+public final class ReiThaumaturgeClientPlugin implements REIClientPlugin {
     private static void registerAspectInfoPages() {
         RegistryAccess access = clientRegistryAccess();
         if (access == null) {
@@ -107,7 +108,7 @@ public final class ReiThaumaturgePlugin implements REIClientPlugin {
     @Override
     public Class<REIClientPlugin> getPluginProviderClass() {
         //noinspection unchecked
-        return (Class<REIClientPlugin>) (Class<?>) ReiThaumaturgePlugin.class;
+        return (Class<REIClientPlugin>) (Class<?>) ReiThaumaturgeClientPlugin.class;
     }
 
     @Override

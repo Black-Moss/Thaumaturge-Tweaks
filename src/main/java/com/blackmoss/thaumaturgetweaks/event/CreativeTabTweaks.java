@@ -19,15 +19,11 @@ public final class CreativeTabTweaks {
     private static final ResourceKey<CreativeModeTab> THAUMATURGE_TAB = ResourceKey.create(
             Registries.CREATIVE_MODE_TAB, TTIds.rl("thaumaturge"));
 
-    private CreativeTabTweaks() {
-    }
-
     @SubscribeEvent
     public static void onBuildContents(BuildCreativeModeTabContentsEvent event) {
         if (!THAUMATURGE_TAB.equals(event.getTabKey())) {
             return;
         }
-        // 1.21.1 的 Output 没有 removeIf，先收集再按物品移除
         List<ItemStack> moved = new ArrayList<>();
         for (ItemStack stack : event.getParentEntries()) {
             if (stack.getItem() == TTItems.ESSENTIA_CRYSTAL.get() || stack.getItem() == TTItems.PHIAL.get()) {

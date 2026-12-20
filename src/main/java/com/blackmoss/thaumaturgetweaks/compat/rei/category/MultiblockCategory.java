@@ -62,8 +62,14 @@ public final class MultiblockCategory implements DisplayCategory<MultiblockDispl
     private static final float PREVIEW_SCALE = 15.0F;
     private static final float PREVIEW_ROT_X = 25.0F;
     private static final float PREVIEW_DEPTH = 200.0F;
-    private final ReiDrawable arrow = new ReiDrawable(TEXTURE, 199, 168, 26, 26, 512, 512);
-    private final ReiDrawable resultIcon = new ReiDrawable(TEXTURE, 41, 7, 30, 30, 512, 512);
+    private final ReiDrawable arrow = new ReiDrawable(TEXTURE,
+            199, 168,
+            26, 26,
+            512, 512);
+    private final ReiDrawable resultIcon = new ReiDrawable(TEXTURE,
+            41, 7,
+            30, 30,
+            512, 512);
     private final Renderer icon;
     private final BlockEntityInfusionMatrix matrixPreview;
     private int rotation = 0;
@@ -107,10 +113,7 @@ public final class MultiblockCategory implements DisplayCategory<MultiblockDispl
     private void drawBlueprintPreview(
             GuiGraphics graphics,
             Rectangle bounds,
-            DustTriggerMultiblockRecipe recipe,
-            int mouseX,
-            int mouseY,
-            float delta) {
+            DustTriggerMultiblockRecipe recipe) {
         Blueprint blueprint = lookupBlueprint(recipe.blueprintId());
         if (blueprint == null) {
             return;
@@ -204,7 +207,7 @@ public final class MultiblockCategory implements DisplayCategory<MultiblockDispl
         DustTriggerMultiblockRecipe recipe = (DustTriggerMultiblockRecipe) display.holder().value();
         widgets.add(Widgets.createDrawableWidget(
                 (GuiGraphics graphics, int mx, int my, float delta) ->
-                        drawBlueprintPreview(graphics, bounds, recipe, mx, my, delta)));
+                        drawBlueprintPreview(graphics, bounds, recipe)));
 
         widgets.add(arrow.toWidget(start.x + ARROW_X, start.y + ARROW_Y));
         widgets.add(resultIcon.toWidget(start.x + RESULT_ICON_X, start.y + RESULT_ICON_Y));

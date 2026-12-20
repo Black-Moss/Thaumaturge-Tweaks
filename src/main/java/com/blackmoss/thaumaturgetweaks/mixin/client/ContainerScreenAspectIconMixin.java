@@ -1,4 +1,4 @@
-package com.blackmoss.thaumaturgetweaks.mixin.client.screen;
+package com.blackmoss.thaumaturgetweaks.mixin.client;
 
 import com.blackmoss.thaumaturgetweaks.client.AspectSlotAnnotations;
 import net.minecraft.client.gui.GuiGraphics;
