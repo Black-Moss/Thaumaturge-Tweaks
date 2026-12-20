@@ -25,6 +25,14 @@
 
 Thaumaturge 的饰品装在 [Trinkets](https://modrinth.com/mod/trinkets-updated) 槽位中也能正常生效，不再仅限于 Curios —— 两个饰品模组都会识别，可任选其一使用。
 
+### 物品栏扫描拓展
+
+在本体物品栏扫描的基础上，扫描收纳袋或容器物品时会自动扫描其中的全部物品。
+
+支持：
+- 所有使用 `DataComponents.CONTAINER` 的物品
+- 收纳袋
+
 ### 研究台操作增强
 
 为研究台界面提供便利操作：

@@ -11,11 +11,16 @@ public final class ZhCnProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
+        configuration();
         add("trinkets.slot.chest.charm", "护符");
 
         add("category.thaumaturgetweaks.infernal_furnace.chance", "概率：%s%%");
 
         add("item_group.thaumaturgetweaks.aspect_items", "Thaumaturge | 要素物品");
         add("item_group.thaumaturgetweaks.wands", "Thaumaturge | 法杖");
+    }
+
+    private void configuration() {
+        add("thaumaturgetweaks.configuration.inventory_scan_depth", "物品栏扫描深度");
     }
 }

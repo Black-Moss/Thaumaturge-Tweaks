@@ -25,6 +25,14 @@ Adds full support for Thaumaturge content in [Roughly Enough Items](https://www.
 
 Thaumaturge accessories now work when equipped in a [Trinkets](https://modrinth.com/mod/trinkets-updated) slot, not only in Curios — both accessory mods are checked, so you can keep using either one.
 
+### Inventory Scanning Extensions
+
+Builds on Thaumaturge's inventory scanning to automatically scan everything inside bundle and container items.
+
+Compatible:
+- Bundle
+- All items that use `DataComponents.CONTAINER`
+
 ### Research Table Controls
 
 Quality-of-life enhancements for the Research Table:

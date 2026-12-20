@@ -11,11 +11,17 @@ public final class EnUsProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
+        configuration();
         add("trinkets.slot.chest.charm", "Charm");
 
         add("category.thaumaturgetweaks.infernal_furnace.chance", "Chance: %s%%");
 
         add("item_group.thaumaturgetweaks.aspect_items", "Thaumaturge | Aspect Items");
         add("item_group.thaumaturgetweaks.wands", "Thaumaturge | Wands");
+    }
+
+
+    private void configuration() {
+        add("thaumaturgetweaks.configuration.inventory_scan_depth", "物品栏扫描深度");
     }
 }

@@ -2,5 +2,6 @@
   "category.thaumaturgetweaks.infernal_furnace.chance": "概率：%s%%",
   "item_group.thaumaturgetweaks.aspect_items": "Thaumaturge | 要素物品",
   "item_group.thaumaturgetweaks.wands": "Thaumaturge | 法杖",
+  "thaumaturgetweaks.configuration.inventory_scan_depth": "物品栏扫描深度",
   "trinkets.slot.chest.charm": "护符"
 }

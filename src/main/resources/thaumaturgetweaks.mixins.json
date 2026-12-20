@@ -3,11 +3,15 @@
   "minVersion": "0.8",
   "package": "com.blackmoss.thaumaturgetweaks.mixin",
   "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ScanningManagerMixin"
+  ],
   "client": [
     "client.CreativeModeTabMixin",
-    "client.ThaumatoriumScreenAccessor",
+    "client.InventoryScanHandlerMixin",
     "client.ResearchTableScreenAccessor",
-    "client.ResearchTableScreenMixin"
+    "client.ResearchTableScreenMixin",
+    "client.ThaumatoriumScreenAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
