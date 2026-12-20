@@ -4,11 +4,13 @@
   "package": "com.blackmoss.thaumaturgetweaks.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "ScanningManagerMixin",
     "ThaumometerItemMixin"
   ],
   "client": [
     "client.ContainerScreenAspectIconMixin",
     "client.CreativeModeTabMixin",
+    "client.InventoryScanHandlerMixin",
     "client.ResearchTableScreenAccessor",
     "client.ResearchTableScreenMixin",
     "client.ThaumatoriumScreenAccessor",
