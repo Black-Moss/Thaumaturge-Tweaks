@@ -30,7 +30,7 @@ public class ThaumaturgeTweaks {
         TTCreativeModeTabs.CREATIVE_MODE_TABS.register(modEventBus);
     }
 
-    public static Identifier identifier(String path) {
+    public static Identifier id(String path) {
         return Identifier.fromNamespaceAndPath(MODID, path);
     }
 

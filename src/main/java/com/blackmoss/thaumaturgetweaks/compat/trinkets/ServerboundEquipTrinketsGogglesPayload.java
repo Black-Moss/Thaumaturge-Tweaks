@@ -10,7 +10,7 @@ public record ServerboundEquipTrinketsGogglesPayload() implements CustomPacketPa
     public static final ServerboundEquipTrinketsGogglesPayload INSTANCE = new ServerboundEquipTrinketsGogglesPayload();
 
     public static final Type<ServerboundEquipTrinketsGogglesPayload> TYPE =
-            new Type<>(ThaumaturgeTweaks.identifier("equip_trinkets_goggles"));
+            new Type<>(ThaumaturgeTweaks.id("equip_trinkets_goggles"));
 
     public static final StreamCodec<RegistryFriendlyByteBuf, ServerboundEquipTrinketsGogglesPayload> STREAM_CODEC =
             StreamCodec.unit(INSTANCE);
