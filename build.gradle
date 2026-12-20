@@ -124,6 +124,9 @@ dependencies {
 
     // Jade
     implementation "maven.modrinth:jade:${jade_version}"
+
+    // Create 6.0.10
+    implementation "curse.maven:create-328085:7963363"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {

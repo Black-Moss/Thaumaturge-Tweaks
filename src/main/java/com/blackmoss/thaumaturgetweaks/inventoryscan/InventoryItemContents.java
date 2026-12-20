@@ -1,7 +1,9 @@
 package com.blackmoss.thaumaturgetweaks.inventoryscan;
 
+import com.blackmoss.thaumaturgetweaks.compat.create.CreateToolboxCompat;
 import com.blackmoss.thaumaturgetweaks.config.ThaumaturgeTweaksServerConfig;
 import net.minecraft.world.item.ItemStack;
+import net.neoforged.fml.ModList;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -16,11 +18,7 @@ public final class InventoryItemContents {
     }
 
     private static void collect(ItemStack container, List<ItemStack> result, int depth) {
-        List<ItemStack> inner = BundleHandler.contents(container);
-        if (inner.isEmpty()) {
-            inner = ItemContainerHandler.contents(container);
-        }
-        for (ItemStack stack : inner) {
+        for (ItemStack stack : directContents(container)) {
             if (stack.isEmpty()) {
                 continue;
             }
@@ -32,7 +30,20 @@ public final class InventoryItemContents {
     }
 
     private static List<ItemStack> directContents(ItemStack stack) {
-        List<ItemStack> inner = BundleHandler.contents(stack);
-        return inner.isEmpty() ? ItemContainerHandler.contents(stack) : inner;
+        List<ItemStack> inner = ItemContainerHandler.contents(stack);
+        if (!inner.isEmpty()) {
+            return inner;
+        }
+        inner = BundleHandler.contents(stack);
+        if (!inner.isEmpty()) {
+            return inner;
+        }
+        if (ModList.get().isLoaded("create")) {
+            inner = CreateToolboxCompat.contents(stack);
+            if (!inner.isEmpty()) {
+                return inner;
+            }
+        }
+        return List.of();
     }
 }
