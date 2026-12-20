@@ -17,7 +17,7 @@ public final class ContainerScanTooltip {
             return;
         }
         event.getToolTip()
-                .add(Component.translatable("thaumaturgetweaks.containerscan.tooltip")
+                .add(Component.translatable("tooltip.thaumaturgetweaks.containerscan")
                         .withStyle(ChatFormatting.DARK_AQUA));
     }
 }

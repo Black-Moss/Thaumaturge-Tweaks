@@ -1,6 +1,7 @@
 {
   "category.thaumaturge.infernal_furnace.chance": "Chance: %s%%",
-  "itemGroup.thaumaturgetweaks.aspect_items": "Thaumaturge | Aspect Items",
-  "itemGroup.thaumaturgetweaks.wands": "Thaumaturge | Wands",
-  "thaumaturgetweaks.containerscan.tooltip": "Use it on a container block to scan every item inside it"
+  "item_group.thaumaturgetweaks.aspect_items": "Thaumaturge | Aspect Items",
+  "item_group.thaumaturgetweaks.wands": "Thaumaturge | Wands",
+  "thaumaturgetweaks.configuration.inventory_scan_depth": "物品栏扫描深度",
+  "tooltip.thaumaturgetweaks.containerscan": "Use it on a container block to scan every item inside it"
 }

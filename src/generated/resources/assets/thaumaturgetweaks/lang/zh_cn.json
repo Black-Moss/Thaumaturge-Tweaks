@@ -1,6 +1,7 @@
 {
   "category.thaumaturge.infernal_furnace.chance": "概率：%s%%",
-  "itemGroup.thaumaturgetweaks.aspect_items": "Thaumaturge | 要素物品",
-  "itemGroup.thaumaturgetweaks.wands": "Thaumaturge | 法杖",
-  "thaumaturgetweaks.containerscan.tooltip": "对容器方块使用可一并扫描其中的所有物品"
+  "item_group.thaumaturgetweaks.aspect_items": "Thaumaturge | 要素物品",
+  "item_group.thaumaturgetweaks.wands": "Thaumaturge | 法杖",
+  "thaumaturgetweaks.configuration.inventory_scan_depth": "物品栏扫描深度",
+  "tooltip.thaumaturgetweaks.containerscan": "对容器方块使用可一并扫描其中的所有物品"
 }

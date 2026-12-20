@@ -1,6 +1,6 @@
 package com.blackmoss.thaumaturgetweaks.mixin;
 
-import com.blackmoss.thaumaturgetweaks.inventoryscan.BundleHandler;
+import com.blackmoss.thaumaturgetweaks.inventoryscan.InventoryItemContents;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScanTarget;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScannedStack;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScanningManager;
@@ -26,7 +26,7 @@ public abstract class ScanningManagerMixin {
         if (!(target instanceof ScannedStack(var stack))) {
             return contents;
         }
-        List<ItemStack> extra = BundleHandler.contents(stack);
+        List<ItemStack> extra = InventoryItemContents.contents(stack);
         if (extra.isEmpty()) {
             return contents;
         }

@@ -1,6 +1,6 @@
 package com.blackmoss.thaumaturgetweaks.mixin.client;
 
-import com.blackmoss.thaumaturgetweaks.inventoryscan.BundleHandler;
+import com.blackmoss.thaumaturgetweaks.inventoryscan.InventoryItemContents;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScannedStack;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScanTarget;
 import com.leclowndu93150.thaumaturge.api.research.scan.ScanningManager;
@@ -27,7 +27,7 @@ public abstract class InventoryScanHandlerMixin {
         if (!(target instanceof ScannedStack(var stack))) {
             return false;
         }
-        for (ItemStack content : BundleHandler.contents(stack)) {
+        for (ItemStack content : InventoryItemContents.contents(stack)) {
             if (ScanningManager.isStillScannable(player, ScanTarget.stack(content))) {
                 return true;
             }
