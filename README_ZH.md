@@ -13,7 +13,7 @@
 
 面向 **[Thaumaturge](https://github.com/Leclowndu93150/Thaumaturge)** 的便利性扩展模组。
 
-为本体模组补充了 REI 配方/信息支持、容器方块扫描功能、Thaumaturge 饰品的 Trinkets 支持，以及研究台与神秘炼金塔界面的操作增强。
+为本体模组补充了 REI 配方/信息支持、容器方块扫描功能，以及研究台与神秘炼金塔界面的操作增强。
 
 ## 功能特性
 

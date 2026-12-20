@@ -13,7 +13,7 @@
 
 A quality-of-life addon mod for **[Thaumaturge](https://www.curseforge.com/minecraft/mc-mods/thaumaturge)**.
 
-It adds REI recipe/information support for Thaumaturge's crafting systems, container block scanning, Trinkets support for Thaumaturge accessories, and enhanced controls for the Research Table and Thaumatorium screens.
+It adds REI recipe/information support for Thaumaturge's crafting systems, container block scanning, and enhanced controls for the Research Table and Thaumatorium screens.
 
 ## Features
 
