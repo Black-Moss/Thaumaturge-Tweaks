@@ -12,8 +12,10 @@ public final class EnUsProvider extends LanguageProvider {
     @Override
     protected void addTranslations() {
         add("trinkets.slot.chest.charm", "Charm");
+
         add("category.thaumaturgetweaks.infernal_furnace.chance", "Chance: %s%%");
-        add("itemGroup.thaumaturgetweaks.aspect_items", "Thaumaturge | Aspect Items");
-        add("itemGroup.thaumaturgetweaks.wands", "Thaumaturge | Wands");
+
+        add("item_group.thaumaturgetweaks.aspect_items", "Thaumaturge | Aspect Items");
+        add("item_group.thaumaturgetweaks.wands", "Thaumaturge | Wands");
     }
 }

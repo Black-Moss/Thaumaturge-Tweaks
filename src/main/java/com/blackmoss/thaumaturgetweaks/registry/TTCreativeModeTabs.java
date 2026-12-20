@@ -37,7 +37,7 @@ public final class TTCreativeModeTabs {
     static {
         ASPECT_ITEMS = CREATIVE_MODE_TABS.register("aspect_items",
                 () -> CreativeModeTab.builder()
-                        .title(Component.translatable("itemGroup.thaumaturgetweaks.aspect_items"))
+                        .title(Component.translatable("item_group.thaumaturgetweaks.aspect_items"))
                         .icon(TTCreativeModeTabs::essentiaIcon)
                         .withTabsBefore(TTIds.rl("thaumaturge"))
                         .displayItems((parameters, output) -> {
@@ -63,9 +63,9 @@ public final class TTCreativeModeTabs {
                         }).build());
         WANDS = CREATIVE_MODE_TABS.register("wands",
                 () -> CreativeModeTab.builder()
-                        .title(Component.translatable("itemGroup.thaumaturgetweaks.wands"))
+                        .title(Component.translatable("item_group.thaumaturgetweaks.wands"))
                         .icon(TTCreativeModeTabs::wandIcon)
-                        .withTabsBefore(ThaumaturgeTweaks.identifier("aspect_items"))
+                        .withTabsBefore(ThaumaturgeTweaks.id("aspect_items"))
                         .displayItems((parameters, output) -> {
                             List<ItemStack> wands = new ArrayList<>();
                             for (WandRod rod : TTWandParts.rods()) {
