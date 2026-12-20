@@ -14,11 +14,20 @@ public final class ReiTextDrawable implements DrawableConsumer {
     private final float y;
     private final boolean centerX;
 
-    public ReiTextDrawable(Component text, float scale, int color, float x, float y) {
+    public ReiTextDrawable(
+            Component text,
+            float scale,
+            int color,
+            float x, float y) {
         this(text, scale, color, x, y, false);
     }
 
-    public ReiTextDrawable(Component text, float scale, int color, float x, float y, boolean centerX) {
+    public ReiTextDrawable(
+            Component text,
+            float scale,
+            int color,
+            float x, float y,
+            boolean centerX) {
         this.text = text;
         this.scale = scale;
         this.color = color;

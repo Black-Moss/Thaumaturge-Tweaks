@@ -19,7 +19,6 @@ public final class VoidseerCharmTrinketHandler {
     }
 
     private static final class Callback implements TrinketCallback {
-
         @Override
         public void tick(ItemStack stack, TrinketSlotAccess slot, LivingEntity entity) {
             if (stack.getItem() instanceof VoidseerCharmItem charm) {

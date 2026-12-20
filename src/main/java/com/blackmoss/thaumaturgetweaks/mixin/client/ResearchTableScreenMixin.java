@@ -1,4 +1,4 @@
-package com.blackmoss.thaumaturgetweaks.mixin.client.screen.research;
+package com.blackmoss.thaumaturgetweaks.mixin.client;
 
 import com.leclowndu93150.thaumaturge.api.aspect.IAspect;
 import com.leclowndu93150.thaumaturge.client.screen.research.ResearchTableScreen;
@@ -22,18 +22,19 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
+import javax.annotation.Nullable;
 import java.util.Objects;
 import java.util.Optional;
 
 @Mixin(ResearchTableScreen.class)
 public abstract class ResearchTableScreenMixin {
     @Unique
-    private static final int SHIFT_COMBINE_BATTH = 10;
+    private static final int SHIFT_COMBINE_BATCH = 10;
 
     @Unique
     private static int thaumaturgeTweaks$maxCombinations(
             Player player,
-            @org.jetbrains.annotations.Nullable BlockEntityResearchTable table,
+            @Nullable BlockEntityResearchTable table,
             Holder<IAspect> first,
             Holder<IAspect> second) {
         return Math.min(thaumaturgeTweaks$available(player, table, first), thaumaturgeTweaks$available(player, table, second));
@@ -42,7 +43,7 @@ public abstract class ResearchTableScreenMixin {
     @Unique
     private static int thaumaturgeTweaks$available(
             Player player,
-            @org.jetbrains.annotations.Nullable BlockEntityResearchTable table,
+            @Nullable BlockEntityResearchTable table,
             Holder<IAspect> aspect) {
         int amount = AspectPools.amount(player, aspect);
         if (table != null) {
@@ -54,14 +55,15 @@ public abstract class ResearchTableScreenMixin {
     @Unique
     private static boolean thaumaturgeTweaks$isBonusSource(
             Player player,
-            @org.jetbrains.annotations.Nullable BlockEntityResearchTable table,
+            @Nullable BlockEntityResearchTable table,
             Holder<IAspect> aspect) {
         return table != null && AspectPools.amount(player, aspect) <= 0 && table.bonusAspects().amountOf(aspect) > 0;
     }
 
     @Inject(method = "mouseReleased", at = @At("HEAD"), cancellable = true)
     private void thaumaturgetweaks$combineOnPaletteDrop(
-            MouseButtonEvent event, CallbackInfoReturnable<Boolean> cir) {
+            MouseButtonEvent event,
+            CallbackInfoReturnable<Boolean> cir) {
         ResearchTableScreenAccessor self = (ResearchTableScreenAccessor) this;
         Holder<IAspect> dragged = self.thaumaturgetweaks$draggedAspect();
         if (dragged == null || event.button() != 0) {
@@ -82,7 +84,7 @@ public abstract class ResearchTableScreenMixin {
         }
         BlockEntityResearchTable table = self.thaumaturgetweaks$table();
         boolean batch = Minecraft.getInstance().hasShiftDown();
-        int count = batch ? Math.min(SHIFT_COMBINE_BATTH, thaumaturgeTweaks$maxCombinations(player, table, dragged, target)) : 1;
+        int count = batch ? Math.min(SHIFT_COMBINE_BATCH, thaumaturgeTweaks$maxCombinations(player, table, dragged, target)) : 1;
         for (int i = 0; i < count; i++) {
             boolean bonus1 = thaumaturgeTweaks$isBonusSource(player, table, dragged);
             boolean bonus2 = thaumaturgeTweaks$isBonusSource(player, table, target);
@@ -97,7 +99,9 @@ public abstract class ResearchTableScreenMixin {
 
     @Inject(method = "mouseClicked", at = @At("HEAD"), cancellable = true)
     private void thaumaturgetweaks$eraseOnRightClick(
-            MouseButtonEvent event, boolean doubleClick, CallbackInfoReturnable<Boolean> cir) {
+            MouseButtonEvent event,
+            boolean doubleClick,
+            CallbackInfoReturnable<Boolean> cir) {
         if (event.button() != 1) {
             return;
         }

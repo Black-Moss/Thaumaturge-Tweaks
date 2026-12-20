@@ -23,8 +23,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public final class InfernalFurnaceCategory implements DisplayCategory<InfernalFurnaceDisplay> {
-    public static final CategoryIdentifier<InfernalFurnaceDisplay> ID =
-            CategoryIdentifier.of("thaumaturgetweaks:infernal_furnace");
+    public static final CategoryIdentifier<InfernalFurnaceDisplay> ID = CategoryIdentifier.of("thaumaturgetweaks:infernal_furnace");
 
     private static final int WIDTH = 144;
     private static final int HEIGHT = 108;
@@ -42,12 +41,18 @@ public final class InfernalFurnaceCategory implements DisplayCategory<InfernalFu
     private static final int BONUS_Y = 9;
 
     private final Renderer icon;
-    private final ReiDrawable furnace =
-            new ReiDrawable(TTIds.rl("textures/gui/gui_researchbook_overlay.png"), 445, 452, 67, 60, 512, 512);
-    private final ReiDrawable arrow =
-            new ReiDrawable(TTIds.rl("textures/gui/gui_researchbook_overlay.png"), 199, 168, 26, 26, 512, 512);
-    private final ReiDrawable resultIcon =
-            new ReiDrawable(TTIds.rl("textures/gui/gui_researchbook_overlay.png"), 41, 7, 30, 30, 512, 512);
+    private final ReiDrawable furnace = new ReiDrawable(TTIds.rl("textures/gui/gui_researchbook_overlay.png"),
+            445, 452,
+            67, 60,
+            512, 512);
+    private final ReiDrawable arrow = new ReiDrawable(TTIds.rl("textures/gui/gui_researchbook_overlay.png"),
+            199, 168,
+            26, 26,
+            512, 512);
+    private final ReiDrawable resultIcon = new ReiDrawable(TTIds.rl("textures/gui/gui_researchbook_overlay.png"),
+            41, 7,
+            30, 30,
+            512, 512);
 
     public InfernalFurnaceCategory() {
         this.icon = EntryStacks.of(TTItems.INFERNAL_FURNACE.get());

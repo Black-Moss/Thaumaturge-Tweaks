@@ -21,17 +21,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public final class DustTriggerDisplay implements Display {
-    private final RecipeHolder<DustTrigger> holder;
-
-    DustTriggerDisplay(RecipeHolder<DustTrigger> holder) {
-        this.holder = holder;
-    }
-
-    RecipeHolder<DustTrigger> holder() {
-        return holder;
-    }
-
+public record DustTriggerDisplay(RecipeHolder<DustTrigger> holder) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         List<EntryIngredient> list = new ArrayList<>();

@@ -1,7 +1,7 @@
 package com.blackmoss.thaumaturgetweaks.client;
 
 import com.blackmoss.thaumaturgetweaks.ThaumaturgeTweaks;
-import com.blackmoss.thaumaturgetweaks.mixin.client.screen.essentia.ThaumatoriumScreenAccessor;
+import com.blackmoss.thaumaturgetweaks.mixin.client.ThaumatoriumScreenAccessor;
 import com.leclowndu93150.thaumaturge.client.screen.ThaumatoriumScreen;
 import com.leclowndu93150.thaumaturge.content.essentia.thaumatorium.MenuThaumatorium;
 import com.leclowndu93150.thaumaturge.registry.TTSounds;

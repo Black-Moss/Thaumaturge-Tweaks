@@ -19,17 +19,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 
-public final class MultiblockDisplay implements Display {
-    private final RecipeHolder<DustTrigger> holder;
-
-    MultiblockDisplay(RecipeHolder<DustTrigger> holder) {
-        this.holder = holder;
-    }
-
-    RecipeHolder<DustTrigger> holder() {
-        return holder;
-    }
-
+public record MultiblockDisplay(RecipeHolder<DustTrigger> holder) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         List<EntryIngredient> list = new ArrayList<>();

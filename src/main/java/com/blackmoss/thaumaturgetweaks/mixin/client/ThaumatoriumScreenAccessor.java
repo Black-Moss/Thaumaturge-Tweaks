@@ -1,4 +1,4 @@
-package com.blackmoss.thaumaturgetweaks.mixin.client.screen.essentia;
+package com.blackmoss.thaumaturgetweaks.mixin.client;
 
 import com.leclowndu93150.thaumaturge.client.screen.ThaumatoriumScreen;
 import org.spongepowered.asm.mixin.Mixin;

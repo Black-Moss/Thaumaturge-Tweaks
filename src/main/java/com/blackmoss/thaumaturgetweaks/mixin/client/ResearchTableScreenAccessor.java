@@ -1,4 +1,4 @@
-package com.blackmoss.thaumaturgetweaks.mixin.client.screen.research;
+package com.blackmoss.thaumaturgetweaks.mixin.client;
 
 import com.leclowndu93150.thaumaturge.api.aspect.IAspect;
 import com.leclowndu93150.thaumaturge.client.screen.research.ResearchTableScreen;

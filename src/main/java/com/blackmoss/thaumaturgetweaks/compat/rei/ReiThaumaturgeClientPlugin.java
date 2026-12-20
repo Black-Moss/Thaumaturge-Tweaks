@@ -1,6 +1,7 @@
-package com.blackmoss.thaumaturgetweaks.compat.rei.category;
+package com.blackmoss.thaumaturgetweaks.compat.rei;
 
 import com.blackmoss.thaumaturgetweaks.client.AspectSlotAnnotations;
+import com.blackmoss.thaumaturgetweaks.compat.rei.category.*;
 import com.blackmoss.thaumaturgetweaks.compat.rei.ingredient.AspectEntryDefinition;
 import com.blackmoss.thaumaturgetweaks.compat.rei.ingredient.AspectVesselItemEntryRenderer;
 import com.leclowndu93150.thaumaturge.api.aspect.AspectComponents;
@@ -44,7 +45,7 @@ import java.util.Optional;
 import java.util.function.Consumer;
 
 @REIPluginClient
-public final class ReiThaumaturgePlugin implements REIClientPlugin {
+public final class ReiThaumaturgeClientPlugin implements REIClientPlugin {
     private static void registerAspectInfoPages() {
         RegistryAccess access = clientRegistryAccess();
         if (access == null) {
@@ -162,9 +163,12 @@ public final class ReiThaumaturgePlugin implements REIClientPlugin {
     public void registerCategories(CategoryRegistry registry) {
         registry.add(new ArcaneWorkbenchCategory());
         registry.add(new CrucibleCategory());
-        registry.add(new InfusionCategory<>(InfusionCategory.INFUSION_ID, "gui.thaumaturge.recipe_type.infusion"));
-        registry.add(new InfusionCategory<>(InfusionCategory.ENCHANTMENT_ID, "gui.thaumaturge.recipe_type.infusion_enchantment"));
-        registry.add(new InfusionCategory<>(InfusionCategory.RUNIC_ID, "gui.thaumaturge.recipe_type.runic_augment"));
+        registry.add(new InfusionCategory<>(InfusionCategory.INFUSION_ID,
+                "gui.thaumaturge.recipe_type.infusion"));
+        registry.add(new InfusionCategory<>(InfusionCategory.ENCHANTMENT_ID,
+                "gui.thaumaturge.recipe_type.infusion_enchantment"));
+        registry.add(new InfusionCategory<>(InfusionCategory.RUNIC_ID,
+                "gui.thaumaturge.recipe_type.runic_augment"));
         registry.add(new DustTriggerCategory());
         registry.add(new MultiblockCategory());
         registry.add(new AspectCompositionCategory(pickIconAspect()));
@@ -201,11 +205,16 @@ public final class ReiThaumaturgePlugin implements REIClientPlugin {
             return;
         }
 
-        forEachTypedRecipe(level, TTRecipeTypes.ARCANE.get(), holder -> registry.add(new ArcaneWorkbenchDisplay(holder)));
-        forEachTypedRecipe(level, TTRecipeTypes.CRUCIBLE.get(), holder -> registry.add(new CrucibleDisplay(holder)));
-        forEachTypedRecipe(level, TTRecipeTypes.INFUSION.get(), holder -> registry.add(new InfusionDisplay<>(holder, InfusionCategory.INFUSION_ID)));
-        forEachTypedRecipe(level, TTRecipeTypes.INFUSION_ENCHANTMENT.get(), holder -> registry.add(new InfusionDisplay<>(holder, InfusionCategory.ENCHANTMENT_ID)));
-        forEachTypedRecipe(level, TTRecipeTypes.RUNIC_AUGMENT.get(), holder -> registry.add(new InfusionDisplay<>(holder, InfusionCategory.RUNIC_ID)));
+        forEachTypedRecipe(level, TTRecipeTypes.ARCANE.get(), holder ->
+                registry.add(new ArcaneWorkbenchDisplay(holder)));
+        forEachTypedRecipe(level, TTRecipeTypes.CRUCIBLE.get(), holder ->
+                registry.add(new CrucibleDisplay(holder)));
+        forEachTypedRecipe(level, TTRecipeTypes.INFUSION.get(), holder ->
+                registry.add(new InfusionDisplay<>(holder, InfusionCategory.INFUSION_ID)));
+        forEachTypedRecipe(level, TTRecipeTypes.INFUSION_ENCHANTMENT.get(), holder ->
+                registry.add(new InfusionDisplay<>(holder, InfusionCategory.ENCHANTMENT_ID)));
+        forEachTypedRecipe(level, TTRecipeTypes.RUNIC_AUGMENT.get(), holder ->
+                registry.add(new InfusionDisplay<>(holder, InfusionCategory.RUNIC_ID)));
         forEachTypedRecipe(level, TTRecipeTypes.DUST_TRIGGER.get(), holder -> {
             if (holder.value() instanceof DustTriggerSimpleRecipe || holder.value() instanceof DustTriggerTagRecipe) {
                 registry.add(new DustTriggerDisplay(holder));

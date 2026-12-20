@@ -24,8 +24,7 @@ public final class AspectVesselItemEntryRenderer implements EntryRenderer<ItemSt
             @NotNull EntryStack<ItemStack> entry,
             @NotNull GuiGraphics graphics,
             @NotNull Rectangle bounds,
-            int mouseX,
-            int mouseY,
+            int mouseX, int mouseY,
             float delta) {
         ItemStack stack = entry.getValue();
         if (Minecraft.getInstance().hasShiftDown()

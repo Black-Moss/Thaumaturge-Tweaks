@@ -15,17 +15,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public final class AspectFromStacksDisplay implements Display {
-    private final AspectFromStacksCategory.Wrapper wrapper;
-
-    AspectFromStacksDisplay(AspectFromStacksCategory.Wrapper wrapper) {
-        this.wrapper = wrapper;
-    }
-
-    AspectFromStacksCategory.Wrapper wrapper() {
-        return wrapper;
-    }
-
+public record AspectFromStacksDisplay(AspectFromStacksCategory.Wrapper wrapper) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         List<EntryIngredient> list = new ArrayList<>();

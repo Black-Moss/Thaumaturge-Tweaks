@@ -7,7 +7,6 @@ public final class TrinketState {
 
     private static final boolean LOADED = ModList.get().isLoaded(MOD_ID);
 
-
     public static boolean isLoaded() {
         return LOADED;
     }

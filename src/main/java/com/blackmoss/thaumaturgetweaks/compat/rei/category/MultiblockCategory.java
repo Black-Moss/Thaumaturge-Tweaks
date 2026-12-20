@@ -50,8 +50,20 @@ public final class MultiblockCategory implements DisplayCategory<MultiblockDispl
     private static final int SLOT_ROW_Y = HEIGHT - 20;
     private static final int SLOT_ROW_START_X = 5;
     private static final int SLOT_ROW_SPACING = 20;
-    private final ReiDrawable resultIcon = new ReiDrawable(TEXTURE, 41, 7, 30, 30, 512, 512, 0, 0, 0, 0, 112, 39);
-    private final ReiDrawable arrow = new ReiDrawable(TEXTURE, 199, 168, 26, 26, 512, 512, 0, 0, 0, 0, 39, 0);
+    private final ReiDrawable resultIcon = new ReiDrawable(TEXTURE,
+            41, 7,
+            30, 30,
+            512, 512,
+            0, 0,
+            0, 0,
+            112, 39);
+    private final ReiDrawable arrow = new ReiDrawable(TEXTURE,
+            199, 168,
+            26, 26,
+            512, 512,
+            0, 0,
+            0, 0,
+            39, 0);
     private final Renderer icon;
     private int rotation;
 
@@ -95,7 +107,10 @@ public final class MultiblockCategory implements DisplayCategory<MultiblockDispl
                 .toList();
     }
 
-    private void drawBlueprintPreview(GuiGraphics graphics, Rectangle bounds, DustTriggerMultiblockRecipe recipe) {
+    private void drawBlueprintPreview(
+            GuiGraphics graphics,
+            Rectangle bounds,
+            DustTriggerMultiblockRecipe recipe) {
         Blueprint blueprint = lookupBlueprint(recipe.blueprintId());
         if (blueprint == null) {
             return;
@@ -167,7 +182,7 @@ public final class MultiblockCategory implements DisplayCategory<MultiblockDispl
         DustTriggerMultiblockRecipe recipe = (DustTriggerMultiblockRecipe) display.holder().value();
 
         widgets.add(Widgets.createDrawableWidget(
-                (GuiGraphics graphics, int mx, int my, float delta) ->
+                (GuiGraphics graphics, int _, int _, float _) ->
                         drawBlueprintPreview(graphics, bounds, recipe)));
 
         ItemStack result = recipe.result();

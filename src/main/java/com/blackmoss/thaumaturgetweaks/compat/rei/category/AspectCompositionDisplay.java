@@ -12,17 +12,7 @@ import net.minecraft.resources.Identifier;
 import java.util.List;
 import java.util.Optional;
 
-public final class AspectCompositionDisplay implements Display {
-    private final AspectCompositionCategory.Composition composition;
-
-    AspectCompositionDisplay(AspectCompositionCategory.Composition composition) {
-        this.composition = composition;
-    }
-
-    AspectCompositionCategory.Composition composition() {
-        return composition;
-    }
-
+public record AspectCompositionDisplay(AspectCompositionCategory.Composition composition) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         return List.of(

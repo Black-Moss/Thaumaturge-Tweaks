@@ -15,11 +15,11 @@ public class ServerboundCloudJumpPayloadMixin {
     @Redirect(
             method = "lambda$handle$0",
             at = @At(value = "INVOKE", target = "Lnet/neoforged/fml/ModList;isLoaded(Ljava/lang/String;)Z"))
-    private static boolean thaumaturgetweaks$anyAccessoryMod(ModList modList, String modId) {
-        if (modList.isLoaded(modId)) {
+    private static boolean thaumaturgetweaks$anyAccessoryMod(ModList modList, String modTarget) {
+        if (modList.isLoaded(modTarget)) {
             return true;
         }
-        return modId.equals(TTIds.CURIOS) && AccessoryCompat.isAnyAccessoryModLoaded();
+        return modTarget.equals(TTIds.CURIOS) && AccessoryCompat.isAnyAccessoryModLoaded();
     }
 
     @Redirect(

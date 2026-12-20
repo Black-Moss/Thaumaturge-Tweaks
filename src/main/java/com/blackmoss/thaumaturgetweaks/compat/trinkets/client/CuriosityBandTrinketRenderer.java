@@ -44,8 +44,7 @@ public final class CuriosityBandTrinketRenderer implements TrinketRenderer {
             SubmitNodeCollector submit,
             int light,
             LivingEntityRenderState state,
-            float limbAngle,
-            float limbDistance) {
+            float limbAngle, float limbDistance) {
         if (!(contextModel instanceof HumanoidModel<?> humanoid)) {
             return;
         }

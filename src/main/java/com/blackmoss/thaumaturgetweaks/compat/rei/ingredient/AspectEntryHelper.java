@@ -16,9 +16,6 @@ public final class AspectEntryHelper {
 
     private static final Identifier UNKNOWN = ThaumaturgeTweaks.id("unknown");
 
-    private AspectEntryHelper() {
-    }
-
     @Nullable
     public static ResourceKey<IAspect> keyOf(@Nullable Holder<IAspect> aspect) {
         if (aspect == null) {

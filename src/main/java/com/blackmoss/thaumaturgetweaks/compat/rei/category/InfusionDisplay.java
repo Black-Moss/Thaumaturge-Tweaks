@@ -17,22 +17,12 @@ import org.jspecify.annotations.NonNull;
 
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Objects;
 import java.util.Optional;
 
-public final class InfusionDisplay<R extends Recipe<?> & IInfusionRecipe> implements Display {
-    private final RecipeHolder<@NonNull R> holder;
-    private final CategoryIdentifier<?> categoryId;
-
-    InfusionDisplay(RecipeHolder<@NonNull R> holder, CategoryIdentifier<?> categoryId) {
-        this.holder = Objects.requireNonNull(holder, "holder");
-        this.categoryId = Objects.requireNonNull(categoryId, "categoryId");
-    }
-
-    RecipeHolder<@NonNull R> holder() {
-        return holder;
-    }
-
+public record InfusionDisplay<R extends Recipe<?> & IInfusionRecipe>(
+        RecipeHolder<@NonNull R> holder,
+        CategoryIdentifier<?> categoryId
+) implements Display {
     @Override
     public List<EntryIngredient> getInputEntries() {
         List<EntryIngredient> list = new ArrayList<>();

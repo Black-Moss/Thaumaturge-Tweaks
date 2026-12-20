@@ -1,4 +1,4 @@
-package com.blackmoss.thaumaturgetweaks.mixin;
+package com.blackmoss.thaumaturgetweaks.mixin.client;
 
 import com.blackmoss.thaumaturgetweaks.registry.TTCreativeModeTabs;
 import net.minecraft.world.item.CreativeModeTab;

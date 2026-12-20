@@ -15,12 +15,11 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-public final class InfernalFurnaceDisplay implements Display {
-    private final ItemStack input;
-    private final ItemStack defaultOutput;
-    private final List<InfernalBonus> bonuses;
-
-    InfernalFurnaceDisplay(ItemStack input, ItemStack defaultOutput, List<InfernalBonus> bonuses) {
+public record InfernalFurnaceDisplay(
+        ItemStack input,
+        ItemStack defaultOutput,
+        List<InfernalBonus> bonuses) implements Display {
+    public InfernalFurnaceDisplay(ItemStack input, ItemStack defaultOutput, List<InfernalBonus> bonuses) {
         this.input = input;
         this.defaultOutput = defaultOutput;
         this.bonuses = List.copyOf(bonuses);
@@ -32,18 +31,6 @@ public final class InfernalFurnaceDisplay implements Display {
             out.add(new ItemStack(holder.value()));
         }
         return out;
-    }
-
-    public ItemStack input() {
-        return input;
-    }
-
-    public ItemStack defaultOutput() {
-        return defaultOutput;
-    }
-
-    public List<InfernalBonus> bonuses() {
-        return bonuses;
     }
 
     @Override

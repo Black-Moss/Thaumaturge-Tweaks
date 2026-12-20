@@ -22,7 +22,6 @@ public final class AmuletVisTrinketHandler {
     }
 
     private static final class Callback implements TrinketCallback {
-
         @Override
         public void tick(ItemStack stack, TrinketSlotAccess slot, LivingEntity entity) {
             if (stack.getItem() instanceof AmuletVisItem amulet) {
